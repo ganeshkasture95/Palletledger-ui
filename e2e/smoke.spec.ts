@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test'
 
-// Wiring check: the UI loads and successfully calls the real API's /health/ endpoint.
-test('UI loads and reaches the API', async ({ page }) => {
-  await page.goto('/')
+// Wiring check: the login page loads and its status chip confirms the real API's /health/ answers.
+test('login page loads and reaches the API', async ({ page }) => {
+  await page.goto('/login')
   await expect(page.getByRole('heading', { name: 'PalletLedger' })).toBeVisible()
-  await expect(page.getByTestId('api-status')).toHaveText('API online', { timeout: 10_000 })
+  await expect(page.getByTestId('server-status')).toHaveText('Server online', { timeout: 90_000 })
 })

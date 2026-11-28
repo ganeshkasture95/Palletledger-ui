@@ -1,4 +1,9 @@
 import { defineConfig, devices } from '@playwright/test'
+import { config as loadEnv } from 'dotenv'
+
+// Optional local convenience: read an uncommitted .env (EVAL_* demo credentials, URLs).
+// Real environment variables (the evaluator's) always win: dotenv never overrides them.
+loadEnv({ quiet: true })
 
 /**
  * End-to-end tests against an already-running UI and API.
