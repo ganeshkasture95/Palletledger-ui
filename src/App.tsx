@@ -3,7 +3,10 @@ import { AppShell } from './app/AppShell'
 import { RequireAuth, RequireCapability } from './auth/guards'
 import { LoginPage } from './pages/LoginPage'
 import { NotFoundPage } from './pages/NotFoundPage'
-import { DashboardPage, MapPage, ShuttlePage, UsersPage } from './pages/placeholders'
+import { DashboardPage } from './features/dashboard/DashboardPage'
+import { MapPage } from './features/map/MapPage'
+import { ShuttlePage } from './features/shuttle/ShuttlePage'
+import { UsersPage } from './features/users/UsersPage'
 
 /**
  * Routes. Guards mirror the API's permissions (the API still checks every request):

@@ -129,7 +129,11 @@ export function LoginPage() {
             </Typography>
           </Box>
 
-          {reason && !isSubmitting && <Alert severity={reason.severity}>{reason.text}</Alert>}
+          {reason && !isSubmitting && (
+            <Alert severity={reason.severity} role="status">
+              {reason.text}
+            </Alert>
+          )}
           {errors.root?.message && (
             <Alert severity="error" role="alert">
               {errors.root.message}
