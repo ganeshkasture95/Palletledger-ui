@@ -94,6 +94,7 @@ npm test                            # = playwright test (Chromium, non-interacti
 | Date | Command | Environment | Result |
 |---|---|---|---|
 | 1 Dec 2026 | `npm test` | Windows 11, Node 22.16, Playwright 1.65.1 (Chromium). Fresh local API on SQLite seeded with `seed_demo` | **25 passed, 0 failed, 0 skipped, 0 flaky** (≈ 80 s) |
+| 1 Dec 2026 | `npm test` | **Fresh clones of both public repos**, evaluator sequence: `pip install -r requirements.txt` → `migrate --noinput` → `seed_demo` (from `evaluation.json`, run twice) → `runserver --noreload` → `/health/` → `npm install` → `npm start` (HOST/PORT + all three API URL variables) → `npm test` | **25 passed, 0 failed, 0 skipped, 0 flaky** (≈ 83 s). Full JSON report written |
 
 The API also has its own Django test suite (132 tests, all passing on SQLite). It ran on PostgreSQL 18 (Neon) too; see the API README.
 

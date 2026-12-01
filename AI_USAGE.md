@@ -3,7 +3,7 @@
 ## Tools
 
 - **Claude Code** (Anthropic's CLI agent, Claude Opus model): planning, writing code and tests, running commands, debugging, deployment checks, documentation.
-- **Cursor** as the code editor. <!-- TODO before submitting: say whether you used Cursor's AI features, or only the editor. -->
+- **Cursor** as the code editor, for reading, reviewing and editing the code.
 
 No other AI services are used by the application itself.
 
@@ -13,7 +13,7 @@ No other AI services are used by the application itself.
 2. **Building in phases:** data model → auth/users → warehouse API → seed and evaluation setup → hosting → UI foundation → screens with their e2e tests → docs.
 3. **I made the commits myself** after reviewing each phase's changes.
 
-<!-- TODO before submitting: add 2–3 sentences in your own words: what you reviewed yourself, which decisions you changed or pushed back on, what you learned. -->
+**In my own words:** I read the brief and the invitation email myself, then used the agent to turn them into a plan I could follow: a requirements list with edge cases, a technical-decisions document and a short explainer, so I understood *what* was being asked before any code existed. I set the working rules: every phase had to be written down as a plan in the `spec` folder and approved by me first, machine/setup work stayed out of the project, and I did all commits and pushes myself. When something didn't make sense to me I questioned it before accepting it, for example *why demo accounts come from `EVAL_*` variables instead of just the user table* (answer: the brief requires it, and passwords must never be in the repo), whether to host on my own server (I chose free providers because the brief requires free infrastructure), and the "Quantity" label on a pallet, which I noticed could be misread as "number of pallets in a location". That led to clearer wording. I set up the hosting accounts, the database and the hosted passwords myself, and checked the hosted logins and the restart/persistence test with a script that kept my passwords hidden. The main thing I learned is that the database itself must enforce the important rules (one pallet per location), because checks in Python or the UI can't stop two people acting at the same moment.
 
 ## How outputs were checked
 
