@@ -124,7 +124,7 @@ export function LoadDialog({ open, freeCodes, initialLocation, onClose, onLoaded
               inputMode="numeric"
               {...register('quantity')}
               error={Boolean(errors.quantity)}
-              helperText={errors.quantity?.message ?? 'Whole number, 1 to 1,000,000'}
+              helperText={errors.quantity?.message ?? 'Units of the product on this pallet (whole number, 1 to 1,000,000). One location holds one pallet.'}
             />
             <Controller
               name="location"

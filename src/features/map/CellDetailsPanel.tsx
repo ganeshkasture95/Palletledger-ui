@@ -93,7 +93,7 @@ export function CellDetailsPanel({ code, canOperate, onClose, onUnload, onLoadHe
               <Row label="Pallet number" value={pallet.pallet_number} />
               <Row label="Barcode" value={pallet.barcode} />
               <Row label="Product" value={pallet.product_name} />
-              <Row label="Quantity" value={formatNumber(pallet.quantity)} />
+              <Row label="Quantity" value={`${formatNumber(pallet.quantity)} units on this pallet`} />
               <Row label="Location" value={pallet.location} />
               <Row label="Loaded" value={`${formatDateTime(pallet.loaded_at)} by ${pallet.loaded_by}`} />
             </Box>

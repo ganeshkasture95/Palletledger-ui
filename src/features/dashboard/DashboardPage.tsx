@@ -103,7 +103,7 @@ export function DashboardPage() {
                     <TableCell>Pallet</TableCell>
                     <TableCell>Barcode</TableCell>
                     <TableCell>Product</TableCell>
-                    <TableCell align="right">Quantity</TableCell>
+                    <TableCell align="right">Units on pallet</TableCell>
                     <TableCell>Loaded</TableCell>
                   </TableRow>
                 </TableHead>

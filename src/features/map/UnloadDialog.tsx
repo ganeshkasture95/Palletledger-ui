@@ -51,7 +51,7 @@ export function UnloadDialog({ pallet, onClose, onUnloaded }: Props) {
         ) : (
           pallet && (
             <DialogContentText>
-              Unload <strong>{pallet.pallet_number}</strong> ({pallet.product_name}, qty {pallet.quantity}) from{' '}
+              Unload pallet <strong>{pallet.pallet_number}</strong> ({pallet.product_name}, {pallet.quantity} units) from{' '}
               <strong>{pallet.location}</strong>? The shuttle returns it to A1 and it leaves warehouse stock.
             </DialogContentText>
           )
